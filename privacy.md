@@ -12,13 +12,13 @@ alt_lang: ja
 
 # Peppa Privacy Policy
 
-Last updated: September 16, 2026
+Last updated: December 31, 2026
 
 This Privacy Policy explains what information the Peppa Team ("Peppa," "we," "us," or "our") collects when you use the Peppa mobile app and the peppa.games website (together, the "Service"), how we use it, and the choices you have. It is part of our Terms of Service.
 
 ## 1. Who We Are
 
-The Service is operated by the Peppa Team. You can reach us at <info.peppa.games@gmail.com>. We will provide our operator name and address without delay if you ask us at that address.
+The Service is operated by the Peppa Team. You can reach us at <support@sunosuno.jp>. We will provide our operator name and address without delay if you ask us at that address.
 
 The Service is for people aged 13 and over. See Section 10.
 
@@ -105,7 +105,7 @@ We protect your information with access rules that let each person write only th
 
 - **See and change your information:** your profile and content are in the app, where you can edit or delete them.
 - **Delete everything:** use Delete account in the app.
-- **Ask us:** you can ask us to disclose, correct, or delete the information we hold about you, or to stop using it, by emailing <info.peppa.games@gmail.com>. We will respond without undue delay, and we may need to confirm your identity first.
+- **Ask us:** you can ask us to disclose, correct, or delete the information we hold about you, or to stop using it, by emailing <support@sunosuno.jp>. We will respond without undue delay, and we may need to confirm your identity first.
 - **Ads:** see the choices in Section 6.
 
 ## 14. Changes to This Policy
@@ -116,6 +116,6 @@ We may update this policy. We will post the new version with a new "Last updated
 
 **Peppa Team**
 
-Email: <info.peppa.games@gmail.com>
+Email: <support@sunosuno.jp>
 
 This policy is written in English. Any translation is provided for convenience only. If there is any conflict between the English version and a translation, the English version controls, to the extent permitted by law.

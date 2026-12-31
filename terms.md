@@ -12,7 +12,7 @@ alt_lang: ja
 
 # Peppa Terms of Service
 
-Last updated: September 16, 2026
+Last updated: December 31, 2026
 
 These Terms of Service ("Terms") govern your use of the Peppa mobile application and related services (together, the "Service") provided by the Peppa Team ("Peppa," "we," "us," or "our"). By creating an account or otherwise using the Service, you agree to these Terms and to our [Privacy Policy](../privacy/). If you do not agree, do not use the Service.
 
@@ -150,4 +150,4 @@ These Terms are written in English. Any translation is provided for convenience 
 
 **Peppa Team**
 
-Email: <info.peppa.games@gmail.com>
+Email: <support@sunosuno.jp>

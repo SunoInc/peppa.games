@@ -12,7 +12,7 @@ alt_lang: en
 
 # Peppa 利用規約
 
-最終更新日：2026年9月16日
+最終更新日：2026年12月31日
 
 本規約は英語版が正本です。この日本語版は参考のための翻訳であり、内容に食い違いがある場合は英語版が優先します。
 
@@ -169,4 +169,4 @@ PeppaをApple App Storeからダウンロードした場合、利用者は次の
 
 **Peppa Team**
 
-メール：<info.peppa.games@gmail.com>
+メール：<support@sunosuno.jp>
